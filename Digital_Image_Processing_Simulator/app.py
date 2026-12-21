@@ -1,7 +1,7 @@
 import io
 
 import numpy as np
-import streamlit as st
+import streamlit as st  # pyright: ignore[reportMissingImports]
 from PIL import Image, ImageEnhance, ImageFilter, ImageOps
 
 
